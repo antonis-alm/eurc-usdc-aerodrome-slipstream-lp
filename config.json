@@ -1,0 +1,40 @@
+{
+    "chain": "base",
+    "protocol": "aerodrome_slipstream",
+    "pool": "EURC/USDC/10",
+    "pool_address": "0x2E63586D8e385ABA0800b061FDD0eB65d23b87E7",
+    "base_token": "EURC",
+    "quote_token": "USDC",
+    "portfolio_pct": "0.07",
+    "max_exposure_pct": "0.10",
+    "max_position_usd": 10000,
+    "min_position_usd": 100,
+    "min_position_pct": "0.01",
+    "range_width_pct": "0.006",
+    "deploy_buffer_pct": "0.95",
+    "stop_loss_pct": "-0.05",
+    "max_slippage_bps": "25",
+    "take_profit_pcts": "0.10,0.20",
+    "time_horizon_hours": "720",
+    "force_action": "",
+    "force_position_id": null,
+    "token_funding": [
+        {
+            "symbol": "EURC",
+            "address": "0x60a3e35cc302bfa44cb288bc5a4f316fdb1adb42",
+            "amount": "1000",
+            "amount_type": "usd"
+        },
+        {
+            "symbol": "USDC",
+            "address": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+            "amount": "1000",
+            "amount_type": "usd"
+        }
+    ],
+    "anvil_funding": {
+        "ETH": 10,
+        "EURC": 10000,
+        "USDC": 10000
+    }
+}
